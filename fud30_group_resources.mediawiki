@@ -1,0 +1,27 @@
+Description of FUDforum table '''fud30_group_resources'''. This table tracks the assignment of resources to groups.
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+| id || int(11) || NO || PRI || - || auto_increment
+|-
+| group_id || int(11) || NO || MUL || 0 || References [[fud30_groups]].id.
+|-
+| resource_id || int(11) || NO || MUL || 0 || References [[fud30_forum]].id.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+| PRIMARY || UNIQUE || id || 1 || 
+|-
+| fud30_group_resources_i_gr || NOT UNIQUE || group_id || 1 || 
+|-
+| fud30_group_resources_i_gr || NOT UNIQUE || resource_id || 2 || 
+|-
+| fud30_group_resources_i_r || NOT UNIQUE || resource_id || 1 || 
+|}

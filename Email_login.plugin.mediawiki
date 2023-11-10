@@ -1,0 +1,12 @@
+'''Email_login.plugin''' is [[plugins|plugin]] that allows forum users to login to the forum with either their normal username or E-mail addresses.
+
+==Prerequisites==
+None, this plugin can be uploaded and activated as-is on any forum (FUDforum 3.0.2 or higher).
+
+==Usage==
+If this plugin is enabled, users can login with
+* username/password as usual, and also with
+* E-mail address/password.
+
+==Hook==
+This plugin uses FUDforum's ''AUTHENTICATE'' hook.

@@ -1,0 +1,16 @@
+The '''Plugin Manager''' [[Administration|admin control panel]] can be used to enable plugin support for your forum and to activate or deactivate individual plugins. To access the Plugin Manager, navigate to the ''Admin Control Panel'' -> ''Plugin Manager''.
+
+==Enable plugin support==
+To enable plugin support, change "''Plugins Enabled:''" to ''Yes'' and click the ''Set'' button. Note that you can now change the state of the listed plugins to activate or deactivate them (they will be greyed out if plugin support is disabled).
+
+==Configure Plugin==
+Click on the Plugin name in the Plugin Manager Control panel to configure or reconfigure plugins settings.
+
+==Activate a plugin==
+Select the plugins you want to activate from the list of available plugins and click on the ''Change State'' button to install/activate them. Similarly, un-check those that you want to deactivate and click on ''Change State''.
+
+==Add new plugins==
+To add new plugins, click on the ''upload'' link and use FUDforum's [[File Manager]] to upload the required *.plugin files. The plugin will then be listed and can be enabled via this control panel.
+
+==Also see==
+* [[Plugins]], information on how to develop new plugins.

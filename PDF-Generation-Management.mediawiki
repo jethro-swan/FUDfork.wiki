@@ -1,0 +1,19 @@
+The '''PDF Generation Management''' [[Administration|admin control panel]] allows administrators to enable and configure the generation of PDF documents of topics for easy printing and other uses.
+
+==PDF Output Enabled==
+Whether or not to enable PDF output for your forum. Set to ''YES'' to enable the PDF feature or to ''NO'' to disable it.
+
+==Complete Forum Output==
+Whether or not to allow users to generate a PDF document containing ALL the messages in a particular forum. Definitely not recommended for large forums!
+
+==Page Dimensions==
+Choose between A3 (842 x 1190), A4 (595 x 842), A5 (421 x 595), letter (612 x 792) or legal (612 x 1008). The sizes are in points, each point is 1/72 of an inch.
+
+==Horizontal Margin==
+Number of pixels to reserve for white space at the right and left side of the page.
+
+==Vertical Margin==
+Number of pixels to reserve for white space at the top and bottom of the page.
+
+==Maximum CPU Time==
+PDF generation process can be fairly CPU intensive process. This setting allows you to limit the number of seconds PHP script may spend trying to generate the PDF document.

@@ -1,0 +1,85 @@
+FUDforum is controlled via a series of '''control panels''' that are readily available to all of the forum's '''administrators''' via the "'''Admin Control Panel'''" (ACP) link found on nearly every single page of the forum.
+
+Using these control panels, the administrator is able to adjust all of the forum's aspects as well as to manage the forum's files and modify the forum's templates via a convenient template editor.
+
+==Available control panels==
+The following control panels are available:
+
+* [[Forum Dashboard]], the first screen of the Admin Control Panel.
+
+
+[ [[File Manager|Files]] ] [ [[SQL Manager|SQL]] ] [ [[Job Administration System|Jobs]] ]
+
+
+'''General Management:'''
+* [[Global Settings Manager]]
+* [[Plugin Manager]]
+* [[Calendar Manager]]
+* [[Syndication Management]]
+* [[PDF Generation Management]]
+* [[Geolocation Management]]
+* [[Custom Dictionary Spell Checker]]
+* [[Action Log Viewer]]
+* [[Error Log Viewer]]
+* [[Forum Statistics]]
+* [[System Info]]
+
+'''Forum Management:'''
+* Category & Forum Management
+** [[Category Management]]
+** [[Forum Management]]
+* [[Deleted Forums]]
+* [[Announcement Manager]]
+* [[Topic Pruning]]
+* [[Attachment Pruning]]
+* [[Mailing List Manager]]
+* [[Newsgroup Manager]]
+* [[XML Aggregation]]
+
+'''User Management:'''
+* [[User Manager]]
+** [[Account Approval]]
+** [[Add User]]
+** [[Merge Users]]
+** [[Private Message Manager]]
+** [[Privileged User List]]
+** [[Banned User List]]
+* [[Spider Manager]]
+* [[Groups Manager]]
+* [[Rank Manager]]
+* [[User Pruning ]]
+* [[Custom profile fields]]
+* [[Mass E-mail]]
+
+'''Template Management:'''
+* [[Theme Manager]]
+* [[Template Editor]]
+* [[Message Editor]]
+* [[Help Editor]]
+
+'''Icon Management:'''
+* [[MIME Management System]]
+* [[Smiley Manager]]
+* [[Forum Icon Manager]]
+* [[Message Icon Manager]]
+
+'''Avatar Management:'''
+* [[Avatar Approval]]
+* [[Avatar Manager]]
+
+'''Filters:'''
+* [[Replacement and Censorship System]]
+* [[E-mail Filter]]
+* [[IP Filter]]
+* [[Login Filter]]
+* [[File Filter]]
+
+'''Checks/Consistency:'''
+* [[Forum Consistency]]
+* [[Rebuild Search Index]]
+* [[Rebuild Messages]] <small>(previously: Compact Messages)</small>
+* [[Lock/Unlock Forum Files]]
+
+'''Forum Data Management:'''
+* [[Make forum datadump]]
+* [[Import forum data]]

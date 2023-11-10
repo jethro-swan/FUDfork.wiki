@@ -1,0 +1,15 @@
+The '''System Info''' [[Administration|admin control panel]] provides various details about the server setup of the machine FUDforum is running on, including:
+
+* FUDforum Version
+* PHP Version
+* Platform PHP was built on
+* Database Type
+* Database Version
+* Web Server
+* Web Server to PHP interface
+* Web Server User and Group
+* Other Relevant PHP Settings
+
+To access this page, navigate to ''Admin Control Panel'' -> ''System Info''.  Click on the ''Detailed PHP info'' link for more info about your PHP installation (output of the [http://www.php.net/phpinfo phpinfo()] function).
+
+When [[Support|reporting a bug]], please include the output of this control panel with your bug report.

@@ -1,0 +1,13 @@
+FUDforum provides experimental support for '''Microsoft SQL Server''' databases starting.
+
+== SQLSRV driver ==
+Support is based on Microsoft's "SQLSRV" driver, which must be [https://www.microsoft.com/en-us/download/details.aspx?id=20098 downloaded] and installed separately.
+
+To enable, add it to your ''php.ini'' and restart the web server. For example:
+ extension=php_sqlsrv_53_ts_vc6.dll
+
+== Create the database ==
+Users should create a SQL Server database before installing FUDforum.
+
+One would typically start SSMS (SQL Server Management Studio), connect, right click on databases and select "New Database".
+When the wizard starts, enter your database name and click on "OK".

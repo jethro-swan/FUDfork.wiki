@@ -1,0 +1,10 @@
+The '''Action Log Viewer''' (or Admin Log) [[Administration|admin control panel]] shows all administrative actions of privileged users that are logged by FUDforum so that they can later be reviewed by the administrator.
+
+In addition to logging actions of privileged users this control panel also allows the administrator to see failed logins attempts into any of the accounts that have administrative access to the forum, with the IP address of the user who attempted to login. This is an extremely useful feature for tracking down attempted hacking attempts, by people who try to gain administrative access by guessing the password of the administrator(s).
+
+This control panel allows the administrator to see this information by displaying the user name, action, the affected forum data as well as the time of the event.
+
+Click on the ''Clear Admin Log'' link to clear the log by removing all messages from it. Please note that (starting from FUDforum 3.0.3) attempts to clear this log will be logged as well. As a result, it will never be completely empty.
+
+== Also see ==
+* [[fud30_action_log]], table with action log data.

@@ -1,0 +1,21 @@
+Description of FUDforum table '''fud30_msg_store'''. This table is used to store message bodies (if enabled, by default messages are stored in files for quick access). Also see table [[fud30_msg]].
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+|-
+| id || int(11) || NO || PRI || - || auto_increment, message id.
+|-
+| data || text || YES || - || - || Message body text.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+|-
+| PRIMARY || UNIQUE || id || 1 || 
+|}

@@ -1,0 +1,25 @@
+Description of FUDforum table '''fud30_user_ignore'''. This table tracks blacklisted users on users' ignore lists.
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+| id || int(11) || NO || PRI || - || auto_increment
+|-
+| ignore_id || int(11) || NO || - || 0 || References [[fud30_users]].id.
+|-
+| user_id || int(11) || NO || MUL || 0 || References [[fud30_users]].id.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+| PRIMARY || UNIQUE || id || 1 || 
+|-
+| fud30_user_ignore_i_ui || UNIQUE || user_id || 1 || 
+|-
+| fud30_user_ignore_i_ui || UNIQUE || ignore_id || 2 || 
+|}

@@ -1,0 +1,21 @@
+Description of FUDforum table '''fud30_blocked_logins'''. This table stores information about blocked logins. For more information, see [[Login Filter]].
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+|-
+| id || int(11) || NO || PRI || - || auto_increment
+|-
+| login || varchar(255) || NO || - || - || Login regex to block.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+|-
+| PRIMARY || UNIQUE || id || 1 || 
+|}

@@ -1,0 +1,11 @@
+'''Youtube_tag.plugin''' is [[plugins|plugin]] that makes a new [youtube] BBcode tag available for embedding Youtube videos into forum posts. This plugin ships with FUDforum 2.8.1 and later releases.
+
+==Prerequisites==
+None, this plugin can be activated as-is on any forum.
+
+==Usage==
+If this plugin is enabled, you can use the [youtube]VIDEO_ID[&#47;youtube] tag to embed videos into forum posts. Example:
+ [youtube]v4Wy7gRGgeA[/youtube]
+
+==Hooks==
+This plugin implements FUDforum's ''BBCODE2HTML'' and ''HTML2BBCODE'' hooks.

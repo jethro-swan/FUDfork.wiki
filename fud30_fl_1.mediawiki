@@ -1,0 +1,16 @@
+Description of FUDforum table '''fud30_fl_X'''. Lock table for forum X. This tables is and should remain empty. We lock them before writing to the forum's message files to prevent corruption (DB level mutex).
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+| id || int(11) || YES || - || - || -
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+|}

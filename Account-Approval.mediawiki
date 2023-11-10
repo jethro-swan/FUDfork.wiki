@@ -1,0 +1,15 @@
+The '''Account Approval''' [[Administration|admin control panel]] can be used to ''approve'' or ''delete'' users who have registered on your forum.
+
+Sample entry:
+ Login: scott
+ E-mail: dev@null
+ Name: Scott                     	[ Approve Account | Delete Account ]
+ Gender: Unspecified
+ IP Address: 0.0.0.0
+
+Approved users will receive an automated account accepted E-mail and deleted users will receive an account rejected E-mail message.
+
+To enable account approval, navigate to the [[Global Settings Manager]] and set ''New Account Moderation'' to ''Yes''.
+
+== Also see ==
+* [[User Manager]], control panel for managing users.

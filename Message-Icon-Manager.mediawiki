@@ -1,0 +1,6 @@
+The '''Message Icon Manager''' [[Administration|admin control panel]] allows the administrator to add and remove message icons.
+
+Message icons are images that forum users may choose to use as icons of the messages that they post. These icons are listed and can be selected when composing a new message or replying to a message on the forum.
+
+==Also see==
+* [[Forum Icon Manager]], control panel to manage forum icons.

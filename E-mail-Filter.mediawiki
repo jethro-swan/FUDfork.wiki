@@ -1,0 +1,29 @@
+The '''E-mail Filter''' [[Administration|admin control panel]] allows the administrator to <u>block</u> people with a matching E-mail address from ''posting'' messages on the forum. It would also prevent people who's E-mail matches the filter, from ''registering'' on the forum.
+
+Internally, this function uses [http://php.net/manual/en/function.preg-match.php preg_match()] to evaluate the regular expression. One can use a standard ''Negative Look Ahead'' regex to only allow certain E-mail addresses and block all others.
+
+== Block E-mail addresses ==
+===Simple Expression===
+Use this filter if you want to block a specific E-mail address. Ex.
+: ''myemail@emaildomain.com''
+
+===Regular Expression===
+Use this filter if you want to use regular expression masks to match the E-mail addresses. This is very useful if you want to block all people from a certain ISP. Ex. ''.*@aol\.com'' filter would block all people who's E-mail address ends with @aol.com
+
+== Only allow certain E-Mail addresses  ==
+The regular expression filter can also be used to '''block all''' E-mail addresses, '''except''' those containing some sort of a special string or coming from a particular domain.
+
+For example, to allow gMail users access, but block all others, enter:
+ .*@+(?!gmail\.com)
+
+Let take this situation for example: you need to set-up a forum that would only allow registrations of students and staff of a university. There is a slight complication however, while each student has an E-mail address ''@university.edu'', the staff E-mail address vary between ''@staff.university.edu'' and ''@university.on.ca''. Regular expression to the rescue, by using regular expression and FUDforum's special prefix '#' you can easily accomplish this tasks as the example below demonstrates.
+
+Example:
+ .*@+(?!(university\.edu|staff\.university\.edu|university\.on\.ca))
+
+By entering the code above, you will be able to restrict user registrations to people who's E-mail accounts are on the ''university.edu'', ''staff.university.edu'' or ''university.on.ca'' domains.
+
+== Also see ==
+* [[IP Filter]]
+* [[Login Filter]]
+* [[File Filter]]

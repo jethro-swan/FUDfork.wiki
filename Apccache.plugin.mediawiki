@@ -1,0 +1,13 @@
+'''Apc_cache.plugin''' is a [[plugins|plugin]] that uses [http://pecl.php.net/package/APC APC] (Alternative PHP Cache) to cache forum data in-memory. This plugin is intended for high-traffic sites. Currently only ''topic view'' counters are cached and will be written to the DB in batches.
+
+NOTE: It doesn't help to enable more than one caching plugin at a time. Only the first will be used.
+
+==Prerequisites==
+PHP's APC module must be installed and working.
+This plugin is available with FUDforum 3.0.2 and later releases.
+
+==Usage==
+Enable the plugin from the forums [[Plugin Manager]]. 
+
+==Hook==
+This plugin uses FUDforum's ''CACHEGET'' and ''CACHESET'' hooks.

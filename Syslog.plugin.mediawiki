@@ -1,0 +1,10 @@
+'''Syslog.plugin''' is [[plugins|plugin]] that will write forum errors to the system's error log instead of the the [[Error Log Viewer|forum's error_log]] file. This will typically be the [http://en.wikipedia.org/wiki/Event_Viewer Event Log] on Windows systems or [http://en.wikipedia.org/wiki/Syslog syslog] (''/var/log/messages'' file) on Linux/Unix systems.
+
+==Prerequisites==
+None, this plugin can be uploaded and activated as-is on any forum (FUDforum 3.0.2 or higher).
+
+==Usage==
+If this plugin is enabled, you can monitor your system's error log for problems. [[Error Log Viewer|FUDforum's error log]] will remain empty (or at lease, new errors won't be logged to it).
+
+==Hook==
+This plugin uses FUDforum's ''LOGERR'' hook.

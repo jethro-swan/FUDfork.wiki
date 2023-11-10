@@ -1,0 +1,8 @@
+The '''Privileged User List''' [[Administration|admin control panel]] lists all users with elevated permissions on the forum, including: administrators, account moderators, moderators and group leaders. 
+
+User logins are listed with an ''View Profile'' and ''Edit'' link next to each privileged user:
+* Click on the ''Edit'' link to open the user in the [[Moderator/User Manager]] admin control panel.
+* Click on ''View Profile'' to see the user's profile on the forum.
+
+== Also see ==
+* [[User Manager]], control panel for managing users.

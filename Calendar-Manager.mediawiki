@@ -1,0 +1,24 @@
+The '''Calendar Manager''' [[Administration|admin control panel]] can be used to enable, disable and add events to the forum's calendar. This control panel was introduced with FUDforum 3.0.1.
+
+==Settings==
+===Calendar Enabled===
+Enable or disable the forum's built-in calendar.
+
+===Show Birthdays on Calendar===
+Show forum member's birthdays on the built-in calendar. This was introduced with FUDforum 3.0.2.
+
+==Add/Edit New Event==
+===Year===
+Enter a 4 digit year or enter '*' for every year (recurring event).
+
+===Month===
+Enter a 2 digit month or enter '*' for every month (recurring event).
+
+===Day===
+Enter the day of the month.
+
+===Description===
+Enter the description that will appear in the calendar.
+
+===Link to===
+Enter a URL to more info about the event (optional).

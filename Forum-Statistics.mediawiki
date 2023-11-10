@@ -1,0 +1,11 @@
+The '''Forum Statistics''' [[Administration|admin control panel]] allows you to gather statistics about your forum's usage. In addition to forum statistics, this utility will also show you a detailed breakdown of the hard drive space used by the forum as well as the amount of
+MySQL disk space used by the forum.
+
+The statistics engine can be used to analyse the following information:
+
+* '''Number of Posted Message''' - The number of messages posted within a defined time frame.
+* '''Number of Topics''' - The number of topics within a defined time frame.
+* '''Registered Users''' - The number of new user registrations within a defined time frame.
+
+
+You can also specify the detail of the information, by specifying the level of detail, such as daily, weekly, monthly or yearly.

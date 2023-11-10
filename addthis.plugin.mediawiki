@@ -1,0 +1,14 @@
+'''Addthis.plugin''' is a [[plugins|plugin]] that will show Social Bookmarking Widgets from AddThis.com next to forum posts. This will allow visitors to bookmark and share your site easily with several popular services like FaceBook, Twitter, etc.
+
+==Prerequisites==
+This plugin is only available with FUDforum 3.0.2 and later releases.
+
+==Usage==
+Enable the plugin from the forum's [[Plugin Manager]].
+When done, you need to rebuild your forum's themes to insert the AddThis code into the forum's web pages.
+
+==Hook==
+This plugin uses FUDforum's ''COMPILER_EXPAND_TEMPLATE'' hook.
+
+==External links==
+* [http://www.addthis.com/ AddThis website]

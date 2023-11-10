@@ -1,0 +1,5 @@
+The '''Avatar Approval''' [[Administration|admin control panel]] allows the administrator to ''approve'' or ''delete'' the [[avatars]] that forum users wish to use (both URL and uploaded avatars).
+
+Avatars will only be listed here if the [[Global Settings Manager#Avatar Approval|Avatar Approval]] setting of your forum is set to ''TRUE''.
+
+Users will be notified of the administrator's choice via PM (private message) or E-mail.

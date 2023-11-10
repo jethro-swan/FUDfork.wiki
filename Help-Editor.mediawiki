@@ -1,0 +1,9 @@
+The '''Help Editor''' [[Administration|admin control panel]] allows administrators to edit or translate FUDforum's help (or FAQ) files.
+
+When you access the help editor you are presented with a form that allows you to choose the template set and language.
+
+Click on one of the presented help files to edit them. After completing your changes, click "Save Changes". All themes using these help files will be recompiled and will thus immediately be visible on your forum.
+
+If you prefer to edit the help files directly, look under your forum's DATA/thm/default/i18n/en/help directory.
+
+If you translate FUDforum's help into a different language, please also post it on the forum so it can be included into the next release.

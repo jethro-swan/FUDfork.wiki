@@ -1,0 +1,26 @@
+Description of FUDforum table '''fud30_smiley'''. This table lists the forum's [[Smiley|smilies]]. For more information, see [[Smiley Manager]].
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+| id || int(11) || NO || PRI || - || auto_increment
+|-
+| img || varchar(255) || NO || - || - || Smiley file name. For example: ''icon_smile.gif''.
+|-
+| descr || varchar(255) || NO || - || - || Smiley description. For example: ''Smile''.
+|-
+| code || varchar(25) || NO || - || - || Smiley code. For example '':-)''
+|-
+| vieworder || int(11) || NO || - || 0 || List order.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+| PRIMARY || UNIQUE || id || 1 || 
+|}
+

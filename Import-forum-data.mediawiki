@@ -1,0 +1,50 @@
+The '''Import forum data''' [[Administration|admin control panel]] can be used to restore the forum from a datadump.
+
+Importing forum data would result in the loss of all current data inside the forum. It will delete and then restore all files in your forum's directory. It will also drop and recreate all tables (with the forum's table prefix) in your database.
+
+Note that you cannot restore a backup from an older version if you are already running on a newer version. For example, if you are running FUDforum 3.0.2, you cannot restore a FUDforum 3.0.1 or earlier backup. You need to first [[install|re-install the old version]] and then restore the backup (just copy the setting values from your GLOBALS.php into the installer, it only takes a minute or two). This is a common trap, so let's say it again: <font color="red">YOU CAN ONLY RESTORE IF THE BACKUP AND CURRENT FORUM VERSIONS ARE EXACTLY THE SAME!!!</font>.
+
+Responsible forum administrators will not only backup their forums regularly, but also perform test restores after making changes or [[upgrading]] to newer versions of the forum.
+
+== Importing form the ACP ==
+The Admin Control Panel (ACP) will ask for the following information:
+
+After making your selection, click the ''Import Data'' button and monitor the import process until completion.
+
+===Import Data Path===
+
+Enter the full path to your backup file on disk (*.fud or *.fud.gz). This location is displayed on-screen after doing a [[Make forum datadump|forum datadump]]. 
+
+===Skip Search Index===
+
+To skip database tables containing search related data, select the ''Skip Search Index'' check box. However, if you do you will have to [[Rebuild_Search_Index|rebuild your search index]] later. This will make importing the data much quicker, especially on large forums. 
+
+==Command line import==
+If the import is failing due to a web server time-out, you can try to import the dump from command line. 
+
+Run the script like this:
+ $ php -q admimport.php /path/to/dump_file
+
+Where ''/path/to/dump_file'' is the full path to the backup that needs to be imported.
+
+== Common problems ==
+
+=== I cannot log in, what now? ===
+If you cannot log in to the forum (for example, if the previous import failed resulting in the loss of old SQL data), open ''admimport.php'' with a text editor and uncomment/complete the lines below to import data without authentication.
+
+ define('recovery_mode', 1);
+ $_POST['path'] = '/path/to/your/forum/dump';
+
+This is only applicable if you run ''admimport.php'' from a browser (irrelevant if you run from command line).
+
+===SQL errors while importing a 3.0.1 backup===
+Comment out the following lines from adm/admimport.php before importing a FUDforum 3.0.1 backup (starting from line 194):
+ <nowiki>if (__dbtype__ == 'mysql') {
+         $line = str_replace("''", "\'", $line);
+ } else {
+         $line = str_replace("\\'", "''", $line);
+ }</nowiki>
+
+==Also see==
+* [[Make forum datadump]], admin control panel for taking backups.
+

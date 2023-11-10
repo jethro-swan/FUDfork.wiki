@@ -1,0 +1,53 @@
+This '''Category Manager''' [[Administration|admin control panel]] allows administrators to create, edit, remove and reposition the categories for their forums. FUDforum uses categories as containers to logically group forums together.
+
+==Add/ edit category==
+At the top of the page is a form that will allow you to add a new category. When you are editing a category, the form's values will be filled up with the category's properties allowing you to edit them.
+
+===Category Name===
+The name of the category.
+
+===Description===
+Description of the category, this text will appear adjacent to the category name.
+
+You can put raw HTML into this field.
+
+===Collapsible===
+Whether or not users can collapse (hide) this category on the front page. Note the expand (+) and collapse (-) buttons in front of category names.
+
+===Default view===
+Control the ''default appearance'' of this category on the front page. Available choices:
+* open (uncollapsed)
+* collapsed
+* compact
+
+Note that the forum will "remember" users' previous settings. For example, if you ''collapse'' a category, it will remain collapsed for your session until you ''open'' it again.
+
+===Parent category===
+Make this category a child of another category (subcategory) to create a hierarchy of categories.
+
+===Insert position===
+Where to insert the category, below or on top of all the other categories in the forum.
+
+==Available categories==
+Below the form there is a list of all the existing categories in the forum. This list contains links that allow
+you to
+[[Category Management#Edit Category|edit the category]],
+[[Category Management#Delete|delete the category]],
+[[Category Management#Change Position|change its position in the category list]] and
+[[Category Management#Edit Forums|edit the forums inside this category]].
+
+A list of categories is presented at the bottom of the page with the following controls next to each of them: 
+
+===Edit Forums===
+When you click on this link you will be taken to a [[Forum Management|forum management page]], allowing you to manage the forums assigned to this category.
+
+===Edit Category===
+Edit the category options and properties.
+Empty categories without forums won't appear in the forum's index page.
+
+===Delete===
+Clicking this link will delete the category and all of the forums assigned to it. 
+Deleted forums can later be undeleted from the [[Deleted Forums]] ACP.
+
+===Change Position===
+Clicking on the change link will allow you to change the order in which this category is displayed on the forum's pages.

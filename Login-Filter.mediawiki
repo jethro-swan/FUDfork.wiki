@@ -1,0 +1,14 @@
+The '''Login Filter''' [[Administration|admin control panel]] allows the administrator to block people with a matching login name from registering or posting messages on the forum.
+
+This option uses [http://en.wikipedia.org/wiki/Regular_expression regular expressions], so you can enter masks into this field.
+
+Some examples:
+* ''admin'' -- block person with account admin (exact match) 
+* ''admin.*'' -- block people with accounts that start with ''admin''.
+* ''.*admin.*'' -- block people with accounts with the word ''admin'' in it.
+* ''.*fool.*'' -- block people with accounts that contain the text ''fool''.
+
+== Also see ==
+* [[IP Filter]]
+* [[E-mail Filter]]
+* [[File Filter]] 

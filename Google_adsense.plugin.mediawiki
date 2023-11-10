@@ -1,0 +1,21 @@
+'''Google_adsense.plugin''' is a [[plugins|plugin]] that will help you to monetize your forum by displaying banner ads from Google AdSense on the forum's web pages.
+
+==Prerequisites==
+Register your website with Google AdSense to obtain the ad code for your site.
+
+This plugin is only available with FUDforum 3.0.2 and later releases.
+
+==Usage==
+Configure and enable the plugin from the forum's [[Plugin Manager]].
+When done, you need to rebuild your forum's themes to insert the ads into the forum's web pages.
+
+You can add additional HTML to the adcode to customize the look and layout of your ads. For example, to center the ad, add ''<nowiki><center>...</center></nowiki>'' tags to it.
+
+==Hook==
+This plugin uses FUDforum's ''COMPILER_EXPAND_TEMPLATE'' hook.
+
+== Also see ==
+* [[Google_analytics.plugin]]
+
+==External links==
+* [http://www.google.com/adsense/ Google AdSense website]

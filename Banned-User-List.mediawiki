@@ -1,0 +1,6 @@
+The '''Banned User List''' [[Administration|admin control panel]] lists all users that is currently banned from using the forum. 
+
+The ''User Login (Alias)'', ''E-mail'' and ''Ban Expiry Date'' is listed with an ''edit'' link next to each banned user. Clicking on this link will take you to the [[Moderator/User Manager]] admin control panel from where the user's properties can be updated (for example, to unban the user or to adjust the ban's expiry date).
+
+== Also see ==
+* [[User Manager]], control panel for managing users.

@@ -1,0 +1,27 @@
+The '''Mass E-Mail''' [[Administration|admin control panel]] allows the administrator to send bulk messages and newsletters to all the registered users of the forum via E-Mail or PM (Private Message). Useful for important update/news information.
+
+===Send Messages via PM===
+Select this checkbox to send mail via the forum's PM system (only if the forum's [[Global Settings Manager#Allow Private Messaging|PM system is enabled]]).
+
+This option is disabled by default (send message via E-mail).
+
+===Send Messages To===
+Audience to send the message to. Choose between:
+* All Forum Members
+* All Forum Moderators
+* All [[Group Leaders]]
+
+One can also send messages based on user rank as defined in the [[Rank Manager]]. For example:
+* User Rank: Senior Member
+* User Rank: Member
+* User Rank: Junior Member
+
+===Subject===
+Subject of your message to send to registered users.
+
+===Body===
+The body of the message to send to registered users.
+
+===Ignore User Override===
+
+The user can specify that they wish to ignore admin's E-mails via their profile settings. However, if the administrator feels that the message is important enough that all forum members should receive it, then they can overwrite the user's setting, by selecting this option.

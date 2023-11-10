@@ -1,0 +1,19 @@
+'''Dropox.plugin''' is a [[plugins|plugin]] that can be used to automatically upload forum backups to Dropbox.com. This allows forum administrators to store backups off-site. This plugin will ships with FUDforum 3.0.3 and later releases.
+
+==Prerequisites==
+[https://www.dropbox.com/register Register] to get a Dropbox account.
+
+Configure the plugin from the [[Plugin Manager]] by entering your Dropbox's e-mail address and password into the configuration section. When done the plugin can be activated.
+
+==Usage==
+Every time your forum is backed up (manual or automated), the resulting dump file will be uploaded to your dropbox account.
+
+==Hooks==
+This plugin uses FUDforum's ''POST_BACKUP'' hook.
+
+==Also see==
+* [[Ftp_backup.plugin]], use FTP to copy dump files off-site.
+* [[Make forum datadump]], procedure for backing up your forum.
+
+==External links==
+* [http://www.dropbox.com/ Dropbox home page]

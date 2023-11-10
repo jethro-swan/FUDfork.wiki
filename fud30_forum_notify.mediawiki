@@ -1,0 +1,27 @@
+Description of FUDforum table '''fud30_forum_notify'''. This table is used to track forum subscriptions.
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+|-
+| <s>id</s> || <s>int(11)</s> || <s>NO</s> || <s>PRI</s> || - || <s>auto_increment</s>. Removed from FUDforum 3.0.3.
+|-
+| user_id || int(11) || NO || MUL || 0 || References [[fud30_users]].id.
+|-
+| forum_id || int(11) || NO || MUL || 0 || References [[fud30_forum]].id.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+|-
+| PRIMARY || UNIQUE || user_id || 1 || 
+|-
+| PRIMARY || UNIQUE || forum_id || 2 || 
+|-
+| fud30_forum_notify_i_f || NOT UNIQUE || forum_id || 1 || 
+|}

@@ -1,0 +1,26 @@
+Description of FUDforum table '''fud30_custom_tags'''. This table contain information about custom tags that are assigned to users. For details, see [[User Manager]].
+
+== Fields ==
+{| class="wikitable sortable"
+|-
+! Column Name !! Datatype !! Can be Null? !! Key? || Default !! Description
+|-
+|-
+| id || int(11) || NO || PRI || - || auto_increment
+|-
+| name || varchar(255) || NO || - || - || 
+|-
+| user_id || int(11) || NO || MUL || 0 || References [[fud30_users]].id.
+|}
+
+== Keys ==
+{| class="wikitable sortable"
+|-
+! Index Name !! Uniqueness !! Column Name !! Seq in index !! Comments
+|-
+|-
+| PRIMARY || UNIQUE || id || 1 || 
+|-
+| fud30_custom_tags_i_u || NOT UNIQUE || user_id || 1 || 
+|}
+
