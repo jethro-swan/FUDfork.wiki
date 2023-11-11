@@ -1,23 +1,23 @@
 <p align="center"><small>
 [
-[https://github.com/fudforum/FUDforum/wiki Home]
+[https://github.com/jethro-swan/FUDfork/wiki Home]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Features Features]
+[https://github.com/jethro-swan/FUDfork/wiki/Features Features]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Installation Installation]
+[https://github.com/jethro-swan/FUDfork/wiki/Installation Installation]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Upgrading Upgrading]
+[https://github.com/jethro-swan/FUDfork/wiki/Upgrading Upgrading]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Administration Administration]
+[https://github.com/jethro-swan/FUDfork/wiki/Administration Administration]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Support Support]
+[https://github.com/jethro-swan/FUDfork/wiki/Support Support]
 ]
 [
-[https://github.com/fudforum/FUDforum/wiki/Internals Internals]
+[https://github.com/jethro-swan/FUDfork/wiki/Internals Internals]
 ]
 </small></p>
